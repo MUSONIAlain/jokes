@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Random Joke App</title>
+  <link rel="stylesheet" href="/main.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Hello, <%= user %>! 😄</h1>
+    <p class="joke"><%= joke %></p>
+
+    <!-- Button to reload the page and get a new joke -->
+    <form action="/" method="get">
+      <button type="submit">Get Another Joke</button>
+    </form>
+  </div>
+</body>
+</html>
